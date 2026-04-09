@@ -3,9 +3,17 @@
   "id": "easy_refund_renewal",
   "difficulty": "easy",
   "title": "Billing refund for accidental renewal",
+  "description": "A customer says they canceled a Pro annual plan but were charged at renewal this morning.",
   "grader": "grade_easy_refund_renewal",
   "grader_module": "graders.easy_refund_renewal",
   "grader_function": "grade",
+  "grader_file": "graders/easy_refund_renewal.py",
+  "task_file": "tasks/easy_refund_renewal.json",
+  "max_steps": 4,
+  "grader_config": {
+    "module": "graders.easy_refund_renewal",
+    "function": "grade"
+  },
   "constraints": [
     "Route billing cases to the billing queue.",
     "Use high priority for customer-impacting billing errors.",

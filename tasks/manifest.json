@@ -1,5 +1,7 @@
 {
+  "env_name": "customer_support_ops_env",
   "num_tasks": 3,
+  "num_graded_tasks": 3,
   "tasks": [
     {
       "task_id": "easy_refund_renewal",
@@ -8,7 +10,8 @@
       "grader_module": "graders.easy_refund_renewal",
       "grader_function": "grade",
       "task_file": "tasks/easy_refund_renewal.json",
-      "grader_file": "graders/easy_refund_renewal.py"
+      "grader_file": "graders/easy_refund_renewal.py",
+      "max_steps": 4
     },
     {
       "task_id": "medium_replacement_delay",
@@ -17,7 +20,8 @@
       "grader_module": "graders.medium_replacement_delay",
       "grader_function": "grade",
       "task_file": "tasks/medium_replacement_delay.json",
-      "grader_file": "graders/medium_replacement_delay.py"
+      "grader_file": "graders/medium_replacement_delay.py",
+      "max_steps": 4
     },
     {
       "task_id": "hard_account_takeover",
@@ -26,7 +30,9 @@
       "grader_module": "graders.hard_account_takeover",
       "grader_function": "grade",
       "task_file": "tasks/hard_account_takeover.json",
-      "grader_file": "graders/hard_account_takeover.py"
+      "grader_file": "graders/hard_account_takeover.py",
+      "max_steps": 4
     }
-  ]
+  ],
+  "all_tasks_have_graders": true
 }

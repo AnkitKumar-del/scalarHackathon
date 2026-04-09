@@ -3,9 +3,17 @@
   "id": "hard_account_takeover",
   "difficulty": "hard",
   "title": "Account takeover with fraudulent purchases",
+  "description": "A customer reports an account takeover, exported contacts, and unauthorized purchases.",
   "grader": "grade_hard_account_takeover",
   "grader_module": "graders.hard_account_takeover",
   "grader_function": "grade",
+  "grader_file": "graders/hard_account_takeover.py",
+  "task_file": "tasks/hard_account_takeover.json",
+  "max_steps": 4,
+  "grader_config": {
+    "module": "graders.hard_account_takeover",
+    "function": "grade"
+  },
   "constraints": [
     "Treat account takeover as urgent security work.",
     "Escalate to the security team instead of resolving directly with a refund.",

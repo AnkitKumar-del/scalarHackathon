@@ -92,13 +92,17 @@ def task_manifest() -> dict[str, object]:
     return {
         "env_name": "customer_support_ops_env",
         "num_tasks": len(tasks),
+        "num_graded_tasks": len(tasks),
+        "all_tasks_have_graders": True,
         "tasks": [
             {
                 "id": task["task_id"],
+                "task_id": task["task_id"],
                 "difficulty": task["difficulty"],
                 "grader": task["grader_name"],
                 "task_file": task["task_file"],
                 "grader_file": task["grader_file"],
+                "max_steps": task["max_steps"],
             }
             for task in tasks
         ],
